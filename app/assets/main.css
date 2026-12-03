@@ -1,0 +1,143 @@
+@import "tailwindcss";
+@import "tailwindcss-primeui";
+
+@layer base {
+  body {
+    font-family: 'Prompt', 'Plus Jakarta Sans', sans-serif;
+    background-color: #F8FAFC;
+    color: #0F172A;
+  }
+}
+
+/* Custom PrimeVue & PrimeIcons theme tweaks for PharmaGo White/Azure theme */
+:root {
+  --p-primary-50: #eff6ff;
+  --p-primary-100: #dbeafe;
+  --p-primary-200: #bfdbfe;
+  --p-primary-300: #93c5fd;
+  --p-primary-400: #60a5fa;
+  --p-primary-500: #3b82f6;
+  --p-primary-600: #2563eb;
+  --p-primary-700: #1d4ed8;
+  --p-primary-800: #1e40af;
+  --p-primary-900: #1e3a8a;
+  --p-primary-950: #172554;
+}
+
+.p-button {
+  font-family: inherit;
+  border-radius: 0.75rem;
+  font-weight: 600;
+}
+
+.p-card {
+  border-radius: 1rem;
+  border: 1px solid #E2E8F0;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.05);
+  background-color: #ffffff;
+}
+
+.p-inputtext {
+  font-family: inherit;
+  border-radius: 0.75rem;
+}
+
+.p-tag {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.7rem;
+  border-radius: 9999px;
+  font-weight: 700;
+}
+
+/* =========================================================================
+   SweetAlert2 Clinical Theme (White & Azure Blue)
+   ========================================================================= */
+.pharmago-swal-popup {
+  font-family: 'Prompt', 'Plus Jakarta Sans', sans-serif !important;
+  border-radius: 1.25rem !important;
+  padding: 2rem !important;
+  background: #ffffff !important;
+  box-shadow: 0 25px 50px -12px rgba(15, 23, 42, 0.15) !important;
+  border: 1px solid #E2E8F0 !important;
+}
+
+.pharmago-swal-title {
+  font-size: 1.25rem !important;
+  font-weight: 800 !important;
+  color: #0F172A !important;
+  padding-bottom: 0.5rem !important;
+}
+
+.pharmago-swal-html {
+  font-size: 0.925rem !important;
+  color: #475569 !important;
+  line-height: 1.6 !important;
+}
+
+.pharmago-swal-btn-primary {
+  background-color: #2563EB !important;
+  color: #ffffff !important;
+  padding: 0.625rem 1.5rem !important;
+  font-size: 0.875rem !important;
+  font-weight: 700 !important;
+  border-radius: 0.75rem !important;
+  cursor: pointer !important;
+  margin: 0.35rem !important;
+  transition: all 0.2s ease !important;
+  border: none !important;
+  box-shadow: 0 4px 14px rgba(37, 99, 235, 0.25) !important;
+}
+
+.pharmago-swal-btn-primary:hover {
+  background-color: #1D4ED8 !important;
+  transform: translateY(-1px) !important;
+}
+
+.pharmago-swal-btn-secondary {
+  background-color: #F1F5F9 !important;
+  color: #475569 !important;
+  padding: 0.625rem 1.5rem !important;
+  font-size: 0.875rem !important;
+  font-weight: 600 !important;
+  border-radius: 0.75rem !important;
+  cursor: pointer !important;
+  margin: 0.35rem !important;
+  transition: all 0.2s ease !important;
+  border: 1px solid #CBD5E1 !important;
+}
+
+.pharmago-swal-btn-secondary:hover {
+  background-color: #E2E8F0 !important;
+  color: #0F172A !important;
+}
+
+.pharmago-swal-btn-danger {
+  background-color: #DC2626 !important;
+  color: #ffffff !important;
+  padding: 0.625rem 1.5rem !important;
+  font-size: 0.875rem !important;
+  font-weight: 700 !important;
+  border-radius: 0.75rem !important;
+  cursor: pointer !important;
+  margin: 0.35rem !important;
+  transition: all 0.2s ease !important;
+  border: none !important;
+  box-shadow: 0 4px 14px rgba(220, 38, 38, 0.25) !important;
+}
+
+.pharmago-swal-btn-danger:hover {
+  background-color: #B91C1C !important;
+}
+
+.pharmago-toast-popup {
+  font-family: 'Prompt', 'Plus Jakarta Sans', sans-serif !important;
+  border-radius: 1rem !important;
+  border: 1px solid #E2E8F0 !important;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1) !important;
+  padding: 0.75rem 1rem !important;
+}
+
+.pharmago-toast-title {
+  font-size: 0.875rem !important;
+  font-weight: 600 !important;
+}

@@ -1,0 +1,1 @@
+export { default } from "file:///C:/Users/bookgay/Downloads/pharmma/node_modules/@nuxt/vite-builder/dist/runtime/client.manifest.mjs"
